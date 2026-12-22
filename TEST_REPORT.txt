@@ -12,3 +12,5 @@ PASS no JS runtime errors or HTTP requests in tested flow
 NOT TESTED: native Windows/macOS, Edge, Firefox, Safari, mobile browsers, native print dialog. No claim of full cross-browser compatibility.
 
 2026-12-22 release preparation: Node VM recalculation passed synthetic demo metrics, CSV template total, and four invalid input checks. This checks JavaScript calculation logic only. The release environment's Chromium binary was unavailable for a new UI run; the previous browser test report above is retained.
+
+2026-12-22, V0.2.1 template safety patch: executed the published JavaScript analysis and patched template-button handler in a JavaScript test harness. The downloaded template payload contained only the five column headers; one synthetic trade (gross 100, fees 5) produced 1 trade and net P/L 95. Load demo still produced 5 trades and net P/L 980. The repository template was also checked header-only. This is a code-level regression check, not a fresh native browser download or file-open compatibility test.
