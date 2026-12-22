@@ -1,0 +1,13 @@
+COOKIE TRADE ANALYZER 0.2 | Quick start
+
+1. Unzip the package. Open CookieTrade.html in a desktop browser.
+2. Click Load demo. Expected net P/L 980, win rate 60%, profit factor 5.56, fees 70.
+3. Edit CookieTrade_Template.csv in a spreadsheet or text editor and save as UTF-8 CSV. One closed trade per row; same currency throughout. Keep the five headers. Dates YYYY-MM-DD; gross_pnl before fees, fees nonnegative. No currency signs or thousands separators.
+4. Choose CSV or paste CSV and click Analyze pasted data.
+5. Print / Save PDF or Export symbol summary CSV.
+
+Net P/L = gross P/L minus recorded fees. Win rate includes breakeven trades in denominator. Profit factor = sum of positive net P/L / absolute sum of negative net P/L; N/A if no losses. Holding days are calendar days. Curve groups realized P/L by close date, not account equity.
+
+No broker matching, Excel import, currency conversion, duplicate removal, open-position analysis or true account drawdown. Unrecorded costs are excluded. Data stays in the local browser; no network calls by the application. Verify results. Not investment advice.
+
+If import fails, check headers, dates, numbers and encoding. For PDF select your browser print-to-PDF option. See LICENSE.txt.
