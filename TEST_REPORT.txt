@@ -1,0 +1,14 @@
+Cookie Trade 0.2
+Actual test environment: HTML injected into Linux headless Chromium (file URL blocked by administrator) 144.0.7559.96
+PASS demo metrics and rendering
+PASS summary download
+PASS template download
+PASS local CSV upload
+PASS four invalid input cases and stale-result clearing
+PASS print button invocation (not native print dialog)
+PASS Chromium PDF rendering
+PASS 390px viewport horizontal fit
+PASS no JS runtime errors or HTTP requests in tested flow
+NOT TESTED: native Windows/macOS, Edge, Firefox, Safari, mobile browsers, native print dialog. No claim of full cross-browser compatibility.
+
+2026-12-22 release preparation: Node VM recalculation passed synthetic demo metrics, CSV template total, and four invalid input checks. This checks JavaScript calculation logic only. The release environment's Chromium binary was unavailable for a new UI run; the previous browser test report above is retained.
